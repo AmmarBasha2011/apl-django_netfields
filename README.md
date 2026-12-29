@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة django_netfields للغة APL
 
 مكتبة netfields للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `netfields`.
